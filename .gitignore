@@ -1,0 +1,18 @@
+# Dependencies
+frontend/node_modules/
+backend/target/
+
+# Frontend builds
+frontend/dist/
+frontend/.vite/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
